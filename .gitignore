@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.shots/
+qa-shots/
+.proto/
+.proto-tmp/
+prototype-ref/
+*.log
+.DS_Store
+Thumbs.db

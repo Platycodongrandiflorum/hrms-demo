@@ -1,0 +1,270 @@
+/* 薪资模块共用样式 */
+.sal-launch {
+  display: flex; flex-wrap: wrap; align-items: flex-end; gap: 14px;
+  padding: 14px 16px; margin-bottom: 12px;
+  background: #fff; border: 1px solid #e8e8e8; border-radius: 8px;
+}
+.sal-launch__field { display: flex; flex-direction: column; gap: 5px; min-width: 130px; }
+.sal-launch__field > span { font-size: 12px; color: #8c8c8c; }
+.sal-launch__state { flex: 1; min-width: 180px; font-size: 12px; color: #595959; padding-bottom: 6px; line-height: 1.5; }
+.sal-launch__state b { color: #1f1f1f; }
+.sal-launch__state .is-warn { color: #d46b08; }
+.sal-launch__act { display: flex; align-items: center; gap: 8px; padding-bottom: 1px; }
+
+.sal-stats { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin-bottom: 12px; }
+.sal-stats--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.sal-stat {
+  background: #fff; border: 1px solid #e8e8e8; border-radius: 8px; padding: 12px 14px; min-width: 0;
+}
+.sal-stat__label { font-size: 12px; color: #8c8c8c; }
+.sal-stat__value { font-size: 20px; font-weight: 600; color: #1f1f1f; margin-top: 5px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sal-stat__value small { font-size: 12px; font-weight: 400; color: #8c8c8c; margin-left: 3px; }
+.sal-stat__sub { font-size: 12px; color: #8c8c8c; margin-top: 3px; }
+.sal-stat__value.is-warn { color: #d46b08; }
+.sal-stat__value.is-primary { color: #003eb3; }
+
+.sal-summary {
+  display: flex; flex-wrap: wrap; gap: 10px 28px; align-items: center;
+  padding: 12px 16px; background: #fff; border: 1px solid #e8e8e8; border-radius: 8px; margin-bottom: 12px;
+}
+.sal-summary__item { display: flex; align-items: baseline; gap: 6px; font-size: 13px; color: #595959; }
+.sal-summary__item b { font-size: 16px; color: #1f1f1f; font-variant-numeric: tabular-nums; }
+.sal-summary__item b.is-warn { color: #d46b08; }
+.sal-summary__item b.is-primary { color: #003eb3; }
+.sal-summary__div { width: 1px; height: 18px; background: #e8e8e8; }
+
+.sal-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+.sal-chip {
+  display: inline-flex; align-items: center; gap: 5px; height: 28px; padding: 0 11px;
+  border: 1px solid #e8e8e8; border-radius: 14px; background: #fff; color: #595959; font-size: 12px; cursor: pointer;
+}
+.sal-chip b { color: #1f1f1f; }
+.sal-chip.is-warn { border-color: #ffd591; background: #fff7e6; color: #ad4e00; }
+.sal-chip.is-warn b { color: #ad4e00; }
+.sal-chip.is-on { border-color: #003eb3; background: #e6f0ff; color: #003eb3; }
+.sal-chip.is-on b { color: #003eb3; }
+
+.sal-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.sal-toolbar__spacer { flex: 1; }
+.sal-toolbar__search { width: 220px; }
+
+.sal-bar-row { display: grid; grid-template-columns: 180px 1fr 140px; gap: 12px; align-items: center; padding: 7px 0; font-size: 13px; }
+.sal-bar-row__label { color: #1f1f1f; display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.sal-bar-row__label small { color: #8c8c8c; font-size: 11px; }
+.sal-bar-row__track { height: 12px; border-radius: 6px; background: #f0f2f5; overflow: hidden; }
+.sal-bar-row__fill { height: 100%; border-radius: 6px; background: #003eb3; }
+.sal-bar-row__fill.is-fixed { background: #003eb3; }
+.sal-bar-row__fill.is-float { background: #2f9e44; }
+.sal-bar-row__fill.is-deduct { background: #d46b08; }
+.sal-bar-row__fill.is-gray { background: #bfbfbf; }
+.sal-bar-row__val { text-align: right; font-variant-numeric: tabular-nums; color: #1f1f1f; white-space: nowrap; }
+.sal-bar-row__val small { display: block; color: #8c8c8c; font-size: 11px; }
+
+.sal-note { font-size: 12px; color: #8c8c8c; line-height: 1.7; margin-top: 8px; }
+.sal-note b { color: #595959; }
+.sal-warn-box {
+  display: flex; gap: 8px; align-items: flex-start; padding: 9px 12px; margin-bottom: 10px;
+  background: #fff7e6; border: 1px solid #ffe7ba; border-radius: 6px; color: #ad4e00; font-size: 12px; line-height: 1.6;
+}
+.sal-warn-box.is-danger { background: #fff1f0; border-color: #ffccc7; color: #a8071a; }
+.sal-info-box {
+  display: flex; gap: 8px; align-items: flex-start; padding: 9px 12px; margin-bottom: 10px;
+  background: #f0f5ff; border: 1px solid #adc6ff; border-radius: 6px; color: #1d39c4; font-size: 12px; line-height: 1.6;
+}
+.sal-warn-box__icon { flex: none; width: 16px; height: 16px; border-radius: 50%; background: #fa8c16; color: #fff; font-size: 11px; line-height: 16px; text-align: center; margin-top: 1px; }
+.sal-info-box__icon { flex: none; width: 16px; height: 16px; border-radius: 50%; background: #003eb3; color: #fff; font-size: 11px; line-height: 16px; text-align: center; margin-top: 1px; }
+.sal-warn-box b { font-weight: 600; }
+
+.sal-detail-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 24px; }
+.sal-detail-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sal-kv { display: flex; gap: 10px; padding: 5px 0; font-size: 13px; line-height: 1.6; }
+.sal-kv__label { flex: none; width: 92px; color: #8c8c8c; }
+.sal-kv__value { flex: 1; min-width: 0; color: #1f1f1f; word-break: break-word; }
+
+.sal-sub-title { font-size: 14px; font-weight: 600; color: #1f1f1f; margin: 16px 0 8px; display: flex; align-items: center; gap: 8px; }
+.sal-sub-title:first-child { margin-top: 0; }
+.sal-sub-title small { font-weight: 400; color: #8c8c8c; font-size: 12px; }
+.sal-sub-title__extra { margin-left: auto; font-weight: 400; }
+
+.sal-total-row td { background: #fafafa; font-weight: 600; }
+.sal-total-row td.pv-num { font-variant-numeric: tabular-nums; }
+.sal-muted { color: #8c8c8c; }
+.sal-danger { color: #cf1322; }
+.sal-warn { color: #d46b08; }
+.sal-primary { color: #003eb3; }
+.sal-success { color: #389e0d; }
+.sal-num { font-variant-numeric: tabular-nums; text-align: right; }
+.sal-nowrap { white-space: nowrap; }
+.sal-ellipsis { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+/* 计算过程 / 工资表 */
+.sal-calc-block { padding: 10px 12px; background: #fafafa; border-radius: 6px; margin-bottom: 10px; }
+.sal-calc-block__title { font-size: 13px; font-weight: 600; color: #1f1f1f; margin-bottom: 6px; display: flex; align-items: center; gap: 6px; }
+.sal-calc-block__title small { font-weight: 400; color: #8c8c8c; font-size: 12px; }
+.sal-calc-line { display: flex; justify-content: space-between; gap: 16px; padding: 3px 0; font-size: 12px; color: #595959; }
+.sal-calc-line b { color: #1f1f1f; font-variant-numeric: tabular-nums; font-weight: 500; }
+.sal-calc-line.is-total { border-top: 1px dashed #e0e0e0; margin-top: 4px; padding-top: 6px; font-size: 13px; }
+.sal-calc-line.is-total b { font-weight: 600; color: #003eb3; }
+.sal-calc-line__expr { color: #8c8c8c; }
+
+.sal-work-input {
+  width: 58px; height: 28px; padding: 0 4px; border: 1px solid #d9d9d9; border-radius: 4px; background: #fff;
+  font-size: 12px; text-align: right; color: #1f1f1f; font-variant-numeric: tabular-nums;
+}
+.sal-work-input:focus { outline: none; border-color: #003eb3; }
+.sal-work-input:disabled { background: #f5f5f5; color: #8c8c8c; cursor: not-allowed; }
+.sal-work-input--wide { width: 62px; }
+.sal-work-table th, .sal-work-table td { white-space: nowrap; }
+.pv-table-wrap .sal-work-table th, .pv-table-wrap .sal-work-table td { padding-left: 5px; padding-right: 5px; }
+.sal-issue-dot { display: inline-block; margin-left: 4px; font-size: 11px; padding: 0 4px; height: 16px; line-height: 16px; border-radius: 3px; background: #fff7e6; color: #d46b08; border: 1px solid #ffd591; }
+.sal-src-mark { display: inline-block; margin-left: 3px; font-size: 10px; padding: 0 3px; height: 15px; line-height: 15px; border-radius: 2px; background: #e6f0ff; color: #003eb3; }
+
+/* 工资表 */
+.sal-sheet-total {
+  display: flex; flex-wrap: wrap; gap: 10px 30px; padding: 14px 18px; background: #f7f9ff; border: 1px solid #d6e4ff; border-radius: 8px; margin-bottom: 12px;
+}
+.sal-sheet-total__item { display: flex; align-items: baseline; gap: 6px; font-size: 13px; color: #595959; }
+.sal-sheet-total__item b { font-size: 18px; color: #003eb3; font-variant-numeric: tabular-nums; }
+.sal-sheet-total__item.is-strong b { color: #1f1f1f; }
+
+/* 工资条预览 */
+.sal-slip {
+  max-width: 480px; margin: 0 auto; padding: 20px 22px; background: #fff; border: 1px solid #e8e8e8; border-radius: 8px;
+}
+.sal-slip__head { text-align: center; padding-bottom: 12px; border-bottom: 2px solid #003eb3; }
+.sal-slip__title { font-size: 17px; font-weight: 600; color: #1f1f1f; letter-spacing: 1px; }
+.sal-slip__sub { font-size: 12px; color: #8c8c8c; margin-top: 4px; }
+.sal-slip__person { display: flex; flex-wrap: wrap; gap: 4px 18px; padding: 10px 0; font-size: 12px; color: #595959; border-bottom: 1px solid #f0f0f0; }
+.sal-slip__person b { color: #1f1f1f; font-weight: 500; }
+.sal-slip__group { font-size: 12px; font-weight: 600; color: #003eb3; margin: 12px 0 4px; }
+.sal-slip__line { display: flex; justify-content: space-between; padding: 5px 0; font-size: 13px; color: #595959; }
+.sal-slip__line b { color: #1f1f1f; font-variant-numeric: tabular-nums; font-weight: 500; }
+.sal-slip__line.is-total { border-top: 1px dashed #e0e0e0; margin-top: 4px; padding-top: 8px; }
+.sal-slip__line.is-total b { color: #003eb3; font-weight: 600; font-size: 14px; }
+.sal-slip__line.is-net b { color: #cf1322; }
+.sal-slip__foot { margin-top: 14px; padding-top: 10px; border-top: 1px solid #f0f0f0; font-size: 11px; color: #8c8c8c; line-height: 1.7; }
+
+/* 三步配置编辑器 */
+.sal-steps { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
+.sal-step { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; color: #8c8c8c; }
+.sal-step__no { width: 22px; height: 22px; border-radius: 50%; background: #f0f2f5; color: #8c8c8c; font-size: 12px; line-height: 22px; text-align: center; }
+.sal-step.is-on { color: #003eb3; font-weight: 600; }
+.sal-step.is-on .sal-step__no { background: #003eb3; color: #fff; }
+.sal-step.is-done { color: #389e0d; }
+.sal-step.is-done .sal-step__no { background: #f6ffed; color: #389e0d; border: 1px solid #b7eb8f; line-height: 20px; }
+.sal-step__sep { color: #d9d9d9; }
+.sal-editor-sec { background: #fff; border: 1px solid #e8e8e8; border-radius: 8px; padding: 16px 18px; margin-bottom: 12px; }
+.sal-editor-sec__title { font-size: 14px; font-weight: 600; color: #1f1f1f; margin-bottom: 12px; display: flex; align-items: center; gap: 8px; }
+.sal-editor-sec__title small { font-weight: 400; color: #8c8c8c; font-size: 12px; }
+.sal-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 22px; }
+.sal-form-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.sal-form-grid .ui-field__label { font-size: 12px; color: #595959; margin-bottom: 4px; }
+.sal-req { color: #cf1322; margin-left: 2px; }
+.sal-radio-row { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: center; font-size: 13px; min-height: 32px; }
+.sal-radio-row label { display: inline-flex; align-items: center; gap: 5px; cursor: pointer; color: #1f1f1f; white-space: nowrap; }
+.sal-check-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 12px; }
+.sal-check-grid--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.sal-check-item {
+  display: flex; align-items: flex-start; gap: 7px; padding: 8px 10px; border: 1px solid #e8e8e8; border-radius: 6px; background: #fff;
+  font-size: 13px; cursor: pointer; min-width: 0;
+}
+.sal-check-item.is-on { border-color: #003eb3; background: #f0f5ff; }
+.sal-check-item.is-disabled { background: #fafafa; color: #8c8c8c; cursor: not-allowed; }
+.sal-check-item__body { flex: 1; min-width: 0; }
+.sal-check-item__main { display: flex; align-items: center; gap: 5px; flex-wrap: wrap; color: #1f1f1f; }
+.sal-check-item.is-disabled .sal-check-item__main { color: #8c8c8c; }
+.sal-check-item__sub { font-size: 11px; color: #8c8c8c; margin-top: 2px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sal-check-item__cnt { flex: none; font-size: 11px; color: #8c8c8c; }
+.sal-mini-tag { display: inline-block; font-size: 10px; padding: 0 4px; height: 16px; line-height: 16px; border-radius: 3px; background: #f0f2f5; color: #595959; white-space: nowrap; }
+.sal-mini-tag.is-blue { background: #e6f0ff; color: #003eb3; }
+.sal-mini-tag.is-warn { background: #fff7e6; color: #d46b08; }
+.sal-mini-tag.is-green { background: #f6ffed; color: #389e0d; }
+.sal-mini-tag.is-red { background: #fff1f0; color: #cf1322; }
+.sal-mini-tag.is-gray { background: #f5f5f5; color: #8c8c8c; }
+
+.sal-item-picker { display: grid; grid-template-columns: 168px minmax(0, 1fr); gap: 14px; }
+.sal-item-picker__nav { border-right: 1px solid #f0f0f0; padding-right: 10px; }
+.sal-item-picker__nav-item {
+  display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 8px 10px; border: 0; border-radius: 6px;
+  background: transparent; text-align: left; font-size: 13px; color: #595959; cursor: pointer;
+}
+.sal-item-picker__nav-item.is-on { background: #e6f0ff; color: #003eb3; font-weight: 600; }
+.sal-item-picker__nav-item span { font-size: 11px; color: #8c8c8c; }
+.sal-item-picker__main { min-width: 0; }
+.sal-item-picker__head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; flex-wrap: wrap; }
+.sal-tpl-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.sal-rule-row { display: grid; grid-template-columns: 150px 90px 90px minmax(0, 1fr) 110px; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid #f5f5f5; font-size: 13px; }
+.sal-rule-row:last-child { border-bottom: 0; }
+.sal-rule-row__item { display: flex; align-items: center; gap: 5px; min-width: 0; }
+.sal-rule-row__item b { font-weight: 500; }
+.sal-rule-row__item small { color: #8c8c8c; font-size: 11px; }
+.sal-rule-input {
+  width: 100%; height: 30px; padding: 0 8px; border: 1px solid #d9d9d9; border-radius: 4px; font-size: 12px; color: #1f1f1f;
+}
+.sal-rule-input:focus { outline: none; border-color: #003eb3; }
+.sal-rule-input.is-error { border-color: #cf1322; background: #fff1f0; }
+.sal-trial-val { text-align: right; font-variant-numeric: tabular-nums; color: #1f1f1f; }
+.sal-trial-val.is-error { color: #cf1322; font-size: 11px; }
+.sal-rule-head { display: grid; grid-template-columns: 150px 90px 90px minmax(0, 1fr) 110px; gap: 10px; padding: 6px 0; font-size: 12px; color: #8c8c8c; border-bottom: 1px solid #e8e8e8; }
+.sal-upload {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px;
+  padding: 22px 12px; border: 1px dashed #bfbfbf; border-radius: 8px; background: #fafafa; color: #595959; font-size: 13px; text-align: center;
+}
+.sal-upload small { color: #8c8c8c; font-size: 12px; }
+.sal-footbar {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 16px; margin-top: 4px;
+  background: #fff; border: 1px solid #e8e8e8; border-radius: 8px; position: sticky; bottom: 0; z-index: 5;
+}
+.sal-footbar__info { font-size: 12px; color: #8c8c8c; }
+.sal-footbar__act { display: flex; gap: 8px; }
+
+/* 账单详情 */
+.sal-bill-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 8px; }
+.sal-bill-head__code { font-size: 18px; font-weight: 600; color: #1f1f1f; font-variant-numeric: tabular-nums; }
+.sal-bill-head__act { margin-left: auto; display: flex; flex-wrap: wrap; gap: 8px; }
+.sal-amount-card { padding: 14px 16px; background: #f7f9ff; border: 1px solid #d6e4ff; border-radius: 8px; }
+.sal-amount-card__main { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.sal-amount-card__label { font-size: 12px; color: #595959; }
+.sal-amount-card__value { font-size: 24px; font-weight: 600; color: #003eb3; font-variant-numeric: tabular-nums; }
+.sal-amount-card__sub { font-size: 12px; color: #8c8c8c; margin-top: 6px; line-height: 1.6; }
+.sal-fee-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.sal-fee-table th, .sal-fee-table td { padding: 7px 8px; border-bottom: 1px solid #f0f0f0; text-align: left; }
+.sal-fee-table th { color: #8c8c8c; font-weight: 400; font-size: 12px; background: #fafafa; }
+.sal-fee-table td.num, .sal-fee-table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.sal-fee-table tr.is-total td { font-weight: 600; background: #fafafa; }
+
+/* 明细表通用 */
+.sal-mini-list { margin: 0; padding: 0; list-style: none; }
+.sal-mini-list li { padding: 4px 0; font-size: 12px; color: #595959; line-height: 1.6; }
+.sal-mini-list b { color: #1f1f1f; font-weight: 500; }
+
+.sal-modal-sum { display: flex; flex-wrap: wrap; gap: 8px 22px; padding: 10px 12px; background: #fafafa; border-radius: 6px; font-size: 13px; color: #595959; margin-top: 10px; }
+.sal-modal-sum b { color: #1f1f1f; font-variant-numeric: tabular-nums; }
+.sal-modal-sum b.is-primary { color: #003eb3; }
+
+/* 报表 */
+.sal-trend-row { cursor: pointer; }
+.sal-trend-row.is-on { background: #f0f5ff; }
+.sal-scope-pill { display: inline-flex; align-items: center; gap: 5px; padding: 2px 8px; border-radius: 10px; background: #f0f2f5; color: #595959; font-size: 12px; }
+.sal-scope-pill.is-warn { background: #fff7e6; color: #d46b08; }
+.sal-scope-pill.is-ok { background: #f6ffed; color: #389e0d; }
+.sal-tabs { display: flex; gap: 2px; border-bottom: 1px solid #e8e8e8; margin-bottom: 12px; flex-wrap: wrap; }
+.sal-tabs__i {
+  padding: 9px 14px; border: 0; background: transparent; font-size: 13px; color: #595959; cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px;
+}
+.sal-tabs__i.is-on { color: #003eb3; border-bottom-color: #003eb3; font-weight: 600; }
+.sal-tabs__i small { margin-left: 4px; color: #8c8c8c; font-weight: 400; }
+
+/* 响应式 */
+@media (max-width: 1280px) {
+  .sal-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (max-width: 960px) {
+  .sal-stats, .sal-stats--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sal-form-grid, .sal-form-grid--3 { grid-template-columns: 1fr; }
+  .sal-check-grid, .sal-check-grid--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sal-item-picker { grid-template-columns: 1fr; }
+  .sal-item-picker__nav { border-right: 0; padding-right: 0; display: flex; gap: 6px; overflow-x: auto; }
+  .sal-item-picker__nav-item { width: auto; white-space: nowrap; }
+  .sal-rule-row, .sal-rule-head { grid-template-columns: 120px 70px 70px minmax(0, 1fr) 90px; font-size: 12px; }
+}

@@ -1,0 +1,1651 @@
+[
+  {
+    "module": "business_analysis",
+    "key": "经营驾驶舱",
+    "title": "经营驾驶舱",
+    "breadcrumb": [
+      "经营驾驶舱"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "approval",
+    "key": "我的申请",
+    "title": "我的申请",
+    "breadcrumb": [
+      "日常办公",
+      "审批管理",
+      "我的申请"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "approval",
+    "key": "审批处理~假勤审批",
+    "title": "假勤审批",
+    "breadcrumb": [
+      "日常办公",
+      "审批管理",
+      "审批处理",
+      "假勤审批"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "approval",
+    "key": "审批处理~业务审批",
+    "title": "业务审批",
+    "breadcrumb": [
+      "日常办公",
+      "审批管理",
+      "审批处理",
+      "业务审批"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "approval",
+    "key": "审批处理~行政审批",
+    "title": "行政审批",
+    "breadcrumb": [
+      "日常办公",
+      "审批管理",
+      "审批处理",
+      "行政审批"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "approval",
+    "key": "审批处理~人事审批",
+    "title": "人事审批",
+    "breadcrumb": [
+      "日常办公",
+      "审批管理",
+      "审批处理",
+      "人事审批"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "approval",
+    "key": "审批处理~财务审批",
+    "title": "财务审批",
+    "breadcrumb": [
+      "日常办公",
+      "审批管理",
+      "审批处理",
+      "财务审批"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "approval",
+    "key": "审批配置~申请记录",
+    "title": "申请记录",
+    "breadcrumb": [
+      "日常办公",
+      "审批管理",
+      "审批配置",
+      "申请记录"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "approval",
+    "key": "审批配置~审批模板设置",
+    "title": "审批模板设置",
+    "breadcrumb": [
+      "日常办公",
+      "审批管理",
+      "审批配置",
+      "审批模板设置"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "approval",
+    "key": "审批配置~业务类型注册",
+    "title": "业务类型注册",
+    "breadcrumb": [
+      "日常办公",
+      "审批管理",
+      "审批配置",
+      "业务类型注册"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "contractcenter",
+    "key": "合同签署",
+    "title": "合同签署",
+    "breadcrumb": [
+      "日常办公",
+      "合同管理",
+      "合同签署"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "contractcenter",
+    "key": "合同模板",
+    "title": "合同模板",
+    "breadcrumb": [
+      "日常办公",
+      "合同管理",
+      "合同模板"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "contractcenter",
+    "key": "劳动合同台账",
+    "title": "劳动合同台账",
+    "breadcrumb": [
+      "日常办公",
+      "合同管理",
+      "劳动合同台账"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "contractcenter",
+    "key": "商务合同台账",
+    "title": "商务合同台账",
+    "breadcrumb": [
+      "日常办公",
+      "合同管理",
+      "商务合同台账"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "mywork",
+    "key": "工作台",
+    "title": "工作台",
+    "breadcrumb": [
+      "日常办公",
+      "我的工作",
+      "工作台"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "todo",
+    "key": "我创建的",
+    "title": "我创建的",
+    "breadcrumb": [
+      "日常办公",
+      "我的工作",
+      "任务中心",
+      "我创建的"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "todo",
+    "key": "我执行的",
+    "title": "我执行的",
+    "breadcrumb": [
+      "日常办公",
+      "我的工作",
+      "任务中心",
+      "我执行的"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "report",
+    "key": "我的汇报",
+    "title": "我的汇报",
+    "breadcrumb": [
+      "日常办公",
+      "我的工作",
+      "工作汇报",
+      "我的汇报"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "report",
+    "key": "汇报统计",
+    "title": "汇报统计",
+    "breadcrumb": [
+      "日常办公",
+      "我的工作",
+      "工作汇报",
+      "汇报统计"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "perfmy",
+    "key": "我的绩效",
+    "title": "我的绩效",
+    "breadcrumb": [
+      "日常办公",
+      "绩效自助",
+      "我的绩效"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "perfself",
+    "key": "绩效规则",
+    "title": "绩效规则",
+    "breadcrumb": [
+      "日常办公",
+      "绩效自助",
+      "绩效规则"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "im",
+    "key": "我的消息",
+    "title": "我的消息",
+    "breadcrumb": [
+      "日常办公",
+      "即时通讯",
+      "我的消息"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "im",
+    "key": "通讯录",
+    "title": "通讯录",
+    "breadcrumb": [
+      "日常办公",
+      "即时通讯",
+      "通讯录"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "im",
+    "key": "群聊",
+    "title": "群聊",
+    "breadcrumb": [
+      "日常办公",
+      "即时通讯",
+      "群聊"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "learn",
+    "key": "课程中心",
+    "title": "课程中心",
+    "breadcrumb": [
+      "日常办公",
+      "学习管理",
+      "课程中心"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "learn",
+    "key": "课程管理",
+    "title": "课程管理",
+    "breadcrumb": [
+      "日常办公",
+      "学习管理",
+      "课程管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "learn",
+    "key": "我的学习",
+    "title": "我的学习",
+    "breadcrumb": [
+      "日常办公",
+      "学习管理",
+      "我的学习"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "learn",
+    "key": "在线考试",
+    "title": "在线考试",
+    "breadcrumb": [
+      "日常办公",
+      "学习管理",
+      "在线考试"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "learn",
+    "key": "考试管理",
+    "title": "考试管理",
+    "breadcrumb": [
+      "日常办公",
+      "学习管理",
+      "考试管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "learn",
+    "key": "证书管理",
+    "title": "证书管理",
+    "breadcrumb": [
+      "日常办公",
+      "学习管理",
+      "证书管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "relation",
+    "key": "员工自助服务",
+    "title": "员工自助服务",
+    "breadcrumb": [
+      "日常办公",
+      "员工关系",
+      "员工自助服务"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "relation",
+    "key": "电子公告~公告查询",
+    "title": "公告查询",
+    "breadcrumb": [
+      "日常办公",
+      "员工关系",
+      "电子公告",
+      "公告查询"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "relation",
+    "key": "电子公告~公告管理",
+    "title": "公告管理",
+    "breadcrumb": [
+      "日常办公",
+      "员工关系",
+      "电子公告",
+      "公告管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "survey",
+    "key": "问卷调查",
+    "title": "问卷调查",
+    "breadcrumb": [
+      "日常办公",
+      "员工关系",
+      "问卷调查"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "employee",
+    "key": "花名册",
+    "title": "花名册",
+    "breadcrumb": [
+      "人事管理",
+      "员工管理",
+      "花名册"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "employee",
+    "key": "员工异动",
+    "title": "员工异动",
+    "breadcrumb": [
+      "人事管理",
+      "员工管理",
+      "员工异动"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "attendance",
+    "key": "考勤数据源",
+    "title": "考勤数据源",
+    "breadcrumb": [
+      "人事管理",
+      "考勤管理",
+      "考勤数据源"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "attendance",
+    "key": "打卡记录",
+    "title": "打卡记录",
+    "breadcrumb": [
+      "人事管理",
+      "考勤管理",
+      "打卡记录"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "attendance",
+    "key": "班次管理",
+    "title": "班次管理",
+    "breadcrumb": [
+      "人事管理",
+      "考勤管理",
+      "班次管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "attendance",
+    "key": "排班管理",
+    "title": "排班管理",
+    "breadcrumb": [
+      "人事管理",
+      "考勤管理",
+      "排班管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "attendance",
+    "key": "出勤记录",
+    "title": "出勤记录",
+    "breadcrumb": [
+      "人事管理",
+      "考勤管理",
+      "出勤记录"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "attendance",
+    "key": "假期管理",
+    "title": "假期管理",
+    "breadcrumb": [
+      "人事管理",
+      "考勤管理",
+      "假期管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "attendance",
+    "key": "考勤报表",
+    "title": "考勤报表",
+    "breadcrumb": [
+      "人事管理",
+      "考勤管理",
+      "考勤报表"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "attendance",
+    "key": "考勤组管理",
+    "title": "考勤组管理",
+    "breadcrumb": [
+      "人事管理",
+      "考勤管理",
+      "考勤组管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "salary",
+    "key": "薪资项管理",
+    "title": "薪资项管理",
+    "breadcrumb": [
+      "人事管理",
+      "薪资管理",
+      "薪资项管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "salary",
+    "key": "配置算薪表",
+    "title": "配置算薪表",
+    "breadcrumb": [
+      "人事管理",
+      "薪资管理",
+      "配置算薪表"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "salary",
+    "key": "一键算薪",
+    "title": "一键算薪",
+    "breadcrumb": [
+      "人事管理",
+      "薪资管理",
+      "一键算薪"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "salary",
+    "key": "薪资账单",
+    "title": "薪资账单",
+    "breadcrumb": [
+      "人事管理",
+      "薪资管理",
+      "薪资账单"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "salary",
+    "key": "工资条管理",
+    "title": "工资条管理",
+    "breadcrumb": [
+      "人事管理",
+      "薪资管理",
+      "工资条管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "salary",
+    "key": "外部计提导入",
+    "title": "外部计提导入",
+    "breadcrumb": [
+      "人事管理",
+      "薪资管理",
+      "外部计提导入"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "salary",
+    "key": "薪资报表",
+    "title": "薪资报表",
+    "breadcrumb": [
+      "人事管理",
+      "薪资管理",
+      "薪资报表"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "social",
+    "key": "社保方案",
+    "title": "社保方案",
+    "breadcrumb": [
+      "人事管理",
+      "社保管理",
+      "社保方案"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "social",
+    "key": "社保档案",
+    "title": "社保档案",
+    "breadcrumb": [
+      "人事管理",
+      "社保管理",
+      "社保档案"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "social",
+    "key": "增减员清单",
+    "title": "增减员清单",
+    "breadcrumb": [
+      "人事管理",
+      "社保管理",
+      "增减员清单"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "social",
+    "key": "补缴申请",
+    "title": "补缴申请",
+    "breadcrumb": [
+      "人事管理",
+      "社保管理",
+      "补缴申请"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "social",
+    "key": "社保台账",
+    "title": "社保台账",
+    "breadcrumb": [
+      "人事管理",
+      "社保管理",
+      "社保台账"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "perf",
+    "key": "绩效设置",
+    "title": "绩效设置",
+    "breadcrumb": [
+      "人事管理",
+      "绩效管理",
+      "绩效设置"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "perf",
+    "key": "绩效规则",
+    "title": "绩效规则",
+    "breadcrumb": [
+      "人事管理",
+      "绩效管理",
+      "绩效规则"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "perf",
+    "key": "已发起考核",
+    "title": "已发起考核",
+    "breadcrumb": [
+      "人事管理",
+      "绩效管理",
+      "已发起考核"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "perf",
+    "key": "绩效结果",
+    "title": "绩效结果",
+    "breadcrumb": [
+      "人事管理",
+      "绩效管理",
+      "绩效结果"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "perf",
+    "key": "我的绩效",
+    "title": "我的绩效",
+    "breadcrumb": [
+      "人事管理",
+      "绩效管理",
+      "我的绩效"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "perf",
+    "key": "绩效反馈",
+    "title": "绩效反馈",
+    "breadcrumb": [
+      "人事管理",
+      "绩效管理",
+      "绩效反馈"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "perf",
+    "key": "绩效档案",
+    "title": "绩效档案",
+    "breadcrumb": [
+      "人事管理",
+      "绩效管理",
+      "绩效档案"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "talent",
+    "key": "人才列表",
+    "title": "人才列表",
+    "breadcrumb": [
+      "人才库",
+      "人才列表"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "talent",
+    "key": "海量人才",
+    "title": "海量人才",
+    "breadcrumb": [
+      "人才库",
+      "海量人才"
+    ],
+    "tag": "付费"
+  },
+  {
+    "module": "talent",
+    "key": "人才分组",
+    "title": "人才分组",
+    "breadcrumb": [
+      "人才库",
+      "人才分组"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "talent",
+    "key": "标签管理",
+    "title": "标签管理",
+    "breadcrumb": [
+      "人才库",
+      "标签管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "client",
+    "key": "销售线索（客户公海）",
+    "title": "销售线索（客户公海）",
+    "breadcrumb": [
+      "业务中心",
+      "客户管理",
+      "销售线索（客户公海）"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "client",
+    "key": "商机资源库",
+    "title": "商机资源库",
+    "breadcrumb": [
+      "业务中心",
+      "客户管理",
+      "商机资源库"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "client",
+    "key": "我的客户",
+    "title": "我的客户",
+    "breadcrumb": [
+      "业务中心",
+      "客户管理",
+      "我的客户"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "supplier",
+    "key": "供应商管理",
+    "title": "供应商管理",
+    "breadcrumb": [
+      "业务中心",
+      "供应商管理",
+      "供应商管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "supplier",
+    "key": "供应商账单",
+    "title": "供应商账单",
+    "breadcrumb": [
+      "业务中心",
+      "供应商管理",
+      "供应商账单"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "supplier",
+    "key": "供应商付款",
+    "title": "供应商付款",
+    "breadcrumb": [
+      "业务中心",
+      "供应商管理",
+      "供应商付款"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "plan",
+    "key": "我的服务方案",
+    "title": "我的服务方案",
+    "breadcrumb": [
+      "业务中心",
+      "服务方案",
+      "我的服务方案"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "plan",
+    "key": "收费项字典",
+    "title": "收费项字典",
+    "breadcrumb": [
+      "业务中心",
+      "服务方案",
+      "收费项字典"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "flex",
+    "key": "灵工项目",
+    "title": "灵工项目",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "灵活用工",
+      "灵工项目"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "flex",
+    "key": "任务管理",
+    "title": "任务管理",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "灵活用工",
+      "任务管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "flex",
+    "key": "零工人员",
+    "title": "零工人员",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "灵活用工",
+      "零工人员"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "flex",
+    "key": "履约验收",
+    "title": "履约验收",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "灵活用工",
+      "履约验收"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "flex",
+    "key": "灵工结算",
+    "title": "灵工结算",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "灵活用工",
+      "灵工结算"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "flex",
+    "key": "协议与签署",
+    "title": "协议与签署",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "灵活用工",
+      "协议与签署"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "recruit",
+    "key": "招聘项目",
+    "title": "招聘项目",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "招聘服务",
+      "招聘项目"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "recruit",
+    "key": "职位管理",
+    "title": "职位管理",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "招聘服务",
+      "职位管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "recruit",
+    "key": "简历管理",
+    "title": "简历管理",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "招聘服务",
+      "简历管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "recruit",
+    "key": "面试管理",
+    "title": "面试管理",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "招聘服务",
+      "面试管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "recruit",
+    "key": "背调与测评",
+    "title": "背调与测评",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "招聘服务",
+      "背调与测评"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "recruit",
+    "key": "Offer 与谈薪",
+    "title": "Offer 与谈薪",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "招聘服务",
+      "Offer 与谈薪"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "recruit",
+    "key": "到岗确认",
+    "title": "到岗确认",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "招聘服务",
+      "到岗确认"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "recruit",
+    "key": "保证期管理",
+    "title": "保证期管理",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "招聘服务",
+      "保证期管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "recruit",
+    "key": "渠道管理",
+    "title": "渠道管理",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "招聘服务",
+      "渠道管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "recruit",
+    "key": "招聘结算",
+    "title": "招聘结算",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "招聘服务",
+      "招聘结算"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "recruit",
+    "key": "招聘进度",
+    "title": "招聘进度",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "招聘服务",
+      "招聘进度"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "training",
+    "key": "培训项目",
+    "title": "培训项目",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "培训业务",
+      "培训项目"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "training",
+    "key": "培训需求",
+    "title": "培训需求",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "培训业务",
+      "培训需求"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "training",
+    "key": "班期管理",
+    "title": "班期管理",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "培训业务",
+      "班期管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "training",
+    "key": "学员库",
+    "title": "学员库",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "培训业务",
+      "学员库"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "training",
+    "key": "讲师与课酬",
+    "title": "讲师与课酬",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "培训业务",
+      "讲师与课酬"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "training",
+    "key": "证书与资质",
+    "title": "证书与资质",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "培训业务",
+      "证书与资质"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "training",
+    "key": "培训出账",
+    "title": "培训出账",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "培训业务",
+      "培训出账"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "training",
+    "key": "课程库",
+    "title": "课程库",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "培训业务",
+      "课程库"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "training",
+    "key": "讲师库",
+    "title": "讲师库",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "培训业务",
+      "讲师库"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "welfare",
+    "key": "项目看板",
+    "title": "项目看板",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "员工福利",
+      "项目看板"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "welfare",
+    "key": "福利项目",
+    "title": "福利项目",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "员工福利",
+      "福利项目"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "welfare",
+    "key": "福利计划",
+    "title": "福利计划",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "员工福利",
+      "福利计划"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "welfare",
+    "key": "商业险保单",
+    "title": "商业险保单",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "员工福利",
+      "商业险保单"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "welfare",
+    "key": "采购批次",
+    "title": "采购批次",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "员工福利",
+      "采购批次"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "welfare",
+    "key": "健康服务名单",
+    "title": "健康服务名单",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "员工福利",
+      "健康服务名单"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "welfare",
+    "key": "交付凭证",
+    "title": "交付凭证",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "员工福利",
+      "交付凭证"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "welfare",
+    "key": "福利产品目录",
+    "title": "福利产品目录",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "员工福利",
+      "福利产品目录"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "welfare",
+    "key": "供应商与佣金",
+    "title": "供应商与佣金",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "员工福利",
+      "供应商与佣金"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "welfare",
+    "key": "福利账单",
+    "title": "福利账单",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "员工福利",
+      "福利账单"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "welfare",
+    "key": "资金台账",
+    "title": "资金台账",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "员工福利",
+      "资金台账"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "assessment",
+    "key": "测评概览",
+    "title": "测评概览",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "人才测评",
+      "测评概览"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "assessment",
+    "key": "测评项目",
+    "title": "测评项目",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "人才测评",
+      "测评项目"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "assessment",
+    "key": "参评人台账",
+    "title": "参评人台账",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "人才测评",
+      "参评人台账"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "assessment",
+    "key": "量表与工具库",
+    "title": "量表与工具库",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "人才测评",
+      "量表与工具库"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "assessment",
+    "key": "授权点数池",
+    "title": "授权点数池",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "人才测评",
+      "授权点数池"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "assessment",
+    "key": "项目变更单",
+    "title": "项目变更单",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "人才测评",
+      "项目变更单"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "assessment",
+    "key": "测评出账",
+    "title": "测评出账",
+    "breadcrumb": [
+      "业务中心",
+      "服务交付",
+      "人才测评",
+      "测评出账"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "business_analysis",
+    "key": "项目管理",
+    "title": "项目管理",
+    "breadcrumb": [
+      "业务中心",
+      "项目管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "settle",
+    "key": "实收账单",
+    "title": "实收账单",
+    "breadcrumb": [
+      "业务中心",
+      "结算中心",
+      "实收账单"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "settle",
+    "key": "我的开票申请",
+    "title": "我的开票申请",
+    "breadcrumb": [
+      "业务中心",
+      "结算中心",
+      "我的开票申请"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "settle",
+    "key": "到款认领",
+    "title": "到款认领",
+    "breadcrumb": [
+      "业务中心",
+      "结算中心",
+      "到款认领"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "finance",
+    "key": "开票申请",
+    "title": "开票申请",
+    "breadcrumb": [
+      "财务中心",
+      "开票申请"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "finance",
+    "key": "到款发布",
+    "title": "到款发布",
+    "breadcrumb": [
+      "财务中心",
+      "到款发布"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "finance",
+    "key": "到款明细",
+    "title": "到款明细",
+    "breadcrumb": [
+      "财务中心",
+      "到款明细"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "finance",
+    "key": "客户查询",
+    "title": "客户查询",
+    "breadcrumb": [
+      "财务中心",
+      "客户查询"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "business_analysis",
+    "key": "成本分摊~场地档案",
+    "title": "场地档案",
+    "breadcrumb": [
+      "财务中心",
+      "成本管理",
+      "场地档案"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "business_analysis",
+    "key": "成本分摊~费用录入",
+    "title": "费用录入",
+    "breadcrumb": [
+      "财务中心",
+      "成本管理",
+      "费用录入"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "business_analysis",
+    "key": "成本分摊~分摊规则",
+    "title": "分摊规则",
+    "breadcrumb": [
+      "财务中心",
+      "成本管理",
+      "分摊规则"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "business_analysis",
+    "key": "成本分摊",
+    "title": "成本分摊",
+    "breadcrumb": [
+      "财务中心",
+      "成本管理",
+      "成本分摊"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "business_analysis",
+    "key": "调整审核",
+    "title": "调整审核",
+    "breadcrumb": [
+      "财务中心",
+      "成本管理",
+      "调整审核"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "legal",
+    "key": "合同审核",
+    "title": "合同审核",
+    "breadcrumb": [
+      "法务中心",
+      "合同审核"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "legal",
+    "key": "审核记录",
+    "title": "审核记录",
+    "breadcrumb": [
+      "法务中心",
+      "审核记录"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "calc",
+    "key": "智能算薪计算器",
+    "title": "智能算薪计算器",
+    "breadcrumb": [
+      "智能计算器",
+      "智能算薪计算器"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "calc",
+    "key": "购房贷款测算",
+    "title": "购房贷款测算",
+    "breadcrumb": [
+      "智能计算器",
+      "购房贷款测算"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "calc",
+    "key": "测算记录",
+    "title": "测算记录",
+    "breadcrumb": [
+      "智能计算器",
+      "测算记录"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "calc",
+    "key": "算薪参数",
+    "title": "算薪参数",
+    "breadcrumb": [
+      "智能计算器",
+      "算薪参数"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "calc",
+    "key": "贷款参数",
+    "title": "贷款参数",
+    "breadcrumb": [
+      "智能计算器",
+      "贷款参数"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "calc",
+    "key": "计算规则总览",
+    "title": "计算规则总览",
+    "breadcrumb": [
+      "智能计算器",
+      "计算规则总览"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "notifyall",
+    "key": "通知中心",
+    "title": "通知中心",
+    "breadcrumb": [
+      "通知与消息",
+      "通知中心"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "notifyall",
+    "key": "通知设置",
+    "title": "通知设置",
+    "breadcrumb": [
+      "通知与消息",
+      "通知设置"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "notifyall",
+    "key": "通知模板管理",
+    "title": "通知模板管理",
+    "breadcrumb": [
+      "通知与消息",
+      "通知模板管理"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "notifyall",
+    "key": "发送记录",
+    "title": "发送记录",
+    "breadcrumb": [
+      "通知与消息",
+      "发送记录"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "settings",
+    "key": "企业信息",
+    "title": "企业信息",
+    "breadcrumb": [
+      "系统设置",
+      "企业信息"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "settings",
+    "key": "组织与权限",
+    "title": "组织与权限",
+    "breadcrumb": [
+      "系统设置",
+      "组织与权限"
+    ],
+    "tag": ""
+  },
+  {
+    "module": "settings",
+    "key": "安全与审计",
+    "title": "安全与审计",
+    "breadcrumb": [
+      "系统设置",
+      "安全与审计"
+    ],
+    "tag": ""
+  }
+]

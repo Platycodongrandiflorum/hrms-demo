@@ -1,0 +1,25 @@
+import puppeteer from 'puppeteer-core'
+const CHROME = 'C:/Program Files/Google/Chrome/Application/chrome.exe'
+const browser = await puppeteer.launch({ executablePath: CHROME, headless: 'new', args: ['--no-sandbox','--disable-gpu','--hide-scrollbars'] })
+const page = await browser.newPage()
+await page.setViewport({ width: 1440, height: 900, deviceScaleFactor: 1 })
+await page.evaluateOnNewDocument(() => localStorage.clear())
+const wait = (ms) => new Promise((r) => setTimeout(r, ms))
+await page.goto('http://127.0.0.1:5173/#/login', { waitUntil: 'networkidle0' })
+await wait(500)
+await page.type('#loginPhone', '15810805380', { delay: 5 })
+await page.type('#loginPwd', '123456', { delay: 5 })
+await page.click('.auth__btn')
+await wait(1500)
+await page.evaluate(() => { location.hash = encodeURI('#/m/approval/审批处理~假勤审批') })
+await wait(1400)
+await page.evaluate(() => {
+  const b = [...document.querySelectorAll('button')].find((x) => x.textContent.trim() === '审批')
+  if (b) b.click()
+})
+await wait(800)
+await page.screenshot({ path: '.shots/qa/approval-detail.png' })
+const errs = []
+page.on('console', (m) => { if (m.type() === 'error') errs.push(m.text()) })
+console.log(errs.length ? errs.join('\n') : 'no console errors')
+await browser.close()
